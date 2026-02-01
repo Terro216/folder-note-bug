@@ -1,0 +1,11 @@
+/* Делаем колонку со слайдерами шире и выравниваем по вертикали */
+.markdown-rendered table td:has(.mb-input-type-slider) {
+    min-width: 250px;
+    vertical-align: middle;
+}
+
+/* Центрируем слайдер внутри ячейки */
+table .mb-input-type-slider {
+    margin: 0 auto;
+    padding: 10px 0;
+}

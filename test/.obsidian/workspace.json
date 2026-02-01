@@ -1,0 +1,259 @@
+{
+  "main": {
+    "id": "da3c338a0db8b437",
+    "type": "split",
+    "children": [
+      {
+        "id": "596d69f736e0da3e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a0fd799d11294e1a",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "0e1988e66b3be476",
+    "type": "split",
+    "children": [
+      {
+        "id": "908c574ef1893274",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d61d35fb3342df23",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 284.5
+  },
+  "right": {
+    "id": "cbe4ea82145fe17d",
+    "type": "split",
+    "children": [
+      {
+        "id": "4d5f5fd73a46195e",
+        "type": "tabs",
+        "dimension": 43.881118881118894,
+        "children": [
+          {
+            "id": "748a3d03e77eecae",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Fleet/prompt-engin.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for prompt-engin"
+            }
+          },
+          {
+            "id": "a4153ace26c45b9a",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Fleet/Дверь.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Дверь"
+            }
+          },
+          {
+            "id": "687582e35ec48e66",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "386e57317c7d2c72",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "0fdb6131c2d7ad10",
+            "type": "leaf",
+            "state": {
+              "type": "file-properties",
+              "state": {
+                "file": "20_Hobbies/Poetry/Poetry.md"
+              },
+              "icon": "lucide-info",
+              "title": "File properties for Poetry"
+            }
+          },
+          {
+            "id": "2dc4364ee942e236",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "876b60d3ae2729ed",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ],
+        "currentTab": 6
+      },
+      {
+        "id": "17ee13f46a8c66f1",
+        "type": "tabs",
+        "dimension": 56.118881118881106,
+        "children": [
+          {
+            "id": "9131404840151c48",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
+            }
+          },
+          {
+            "id": "e7110bbf7d240db4",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Fleet/testing-order-params.md"
+              },
+              "icon": "lucide-list",
+              "title": "Outline of testing-order-params"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 322.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "command-palette:Open command palette": false,
+      "templater-obsidian:Templater": false,
+      "omnisearch:Omnisearch": false,
+      "daily-notes:Open today's daily note": false
+    }
+  },
+  "active": "a0fd799d11294e1a",
+  "lastOpenFiles": [
+    "Daily/2026/02-February/2026-02-01-Sunday.md",
+    "Daily/2026/02-February",
+    "Daily/2026",
+    "TF5/TF5.md",
+    "TF4/TF4.md",
+    "TF3/TF3.md",
+    "TF2/TF2.md",
+    "TF5/TF52.md",
+    "TF5/TF51.md",
+    "TF4/TF42.md",
+    "TF4/TF41.md",
+    "TF3/TF32.md",
+    "TF3/TF31.md",
+    "TF2/TF23.md",
+    "TF2/TF22.md",
+    "TF2/TF21.md",
+    "Test folder/Test folder.md",
+    "TF5",
+    "TF4",
+    "TF3",
+    "TF2",
+    "Templates for Templater/Templates for Templater.md",
+    "Folder without folder notes/Folder without folder notes.md",
+    "Templates for Templater/Template for folder.md",
+    "Welcome.md",
+    "Templates for Templater/Daily note.md",
+    "Daily",
+    "Test folder/Test note 5.md",
+    "Test folder/Test note 4.md",
+    "Test folder/Test note 3.md",
+    "Test folder/Test note 2.md",
+    "Test folder/Test note 1.md",
+    "Another folder without folder notes/Content.md",
+    "Another folder without folder notes",
+    "Folder without folder notes",
+    "2026/02-February",
+    "00_System/Assets/http.png",
+    "00_System/Assets/telegram-cloud-photo-size-2-5404512706570094508-y.jpg",
+    "00_System/Assets/АлгоритмыСложность.png",
+    "Assets/Pasted image 20250723020042.png",
+    "Untitled.canvas",
+    "Google Keep/Assets/1704911907901.1477922500.png",
+    "Google Keep/Assets/1701681497418.1656488745.png",
+    "Google Keep/Assets/1635487723784.227123098.png",
+    "Google Keep/Assets/1608230264052.617912735.png",
+    "Google Keep/Assets/18c9fd56f38.8527c8f482d29edc.png",
+    "Google Keep/Assets/15a32c0fd43.8d5a7fd6af2a352e.jpg"
+  ]
+}
